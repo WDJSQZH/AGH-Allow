@@ -1,3 +1,4 @@
 ! Title: AdGuard DNS filter
 ! APP web:juzhi777.app
 @@||aws.shenhua7.vip^|
+@@||cdn.shenhua7.vip^|
